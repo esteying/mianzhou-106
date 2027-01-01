@@ -30,6 +30,10 @@
  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v11m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 4v15q5-1 10 2 5-3 10-2V4Q17 3 12 6v15"/></symbol>
  <symbol id="i-offset" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></symbol>
+ <symbol id="i-pages" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M2 6v12M22 6v12M9.5 8h5m-5 4h5"/></symbol>
+ <symbol id="i-scroll" viewBox="0 0 24 24"><path d="M5 5h14M5 10h14M5 15h14m-11 4 4 3 4-3"/></symbol>
+ <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
  <symbol id="i-wave" viewBox="0 0 80 22"><path d="M1 10c7-8 13-8 20 0s13 8 20 0 13-8 20 0 12 8 18 0M1 17c7-8 13-8 20 0s13 8 20 0 13-8 20 0 12 8 18 0" stroke-width="2"/></symbol>
 </svg>
 <header class="top">
@@ -61,6 +65,10 @@
     <div class="tags">无限流 <b>/</b> 群像 <b>/</b> 双男主 <b>/</b> 轻喜剧</div>
    </div>
    <div id="pitch"></div>
+   <div id="frontLayout" class="layouts" role="group" aria-label="阅读方式">
+    <button data-layout="scroll"><svg class="icon" aria-hidden="true"><use href="#i-scroll"/></svg>上下滚动</button>
+    <button data-layout="pages"><svg class="icon" aria-hidden="true"><use href="#i-pages"/></svg>左右翻页</button>
+   </div>
    <div id="actions">
     <button id="start" class="primary"><span>开始阅读</span><svg class="icon"><use href="#i-next"/></svg></button>
     <button id="resume" class="quiet" hidden></button>
@@ -78,12 +86,38 @@
   <footer><svg class="icon"><use href="#i-wave"/></svg><span id="closing"></span><button class="goTop">回到顶部 ↑</button></footer>
  </section>
  <section id="reading" hidden>
+  <div class="leafHead" aria-label="页眉">
+   <span id="leafTitle"></span>
+   <button id="leafMark" aria-label="添加书签"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></button>
+  </div>
+  <div id="stage"><div id="flow">
   <header class="byline">
-   <div class="folio"><button id="volume" data-tab="toc"></button><i></i><span id="chapN"></span><i></i><span id="size"></span><button id="pin" title="在此处加书签" aria-label="在此处加书签"><svg class="icon"><use href="#i-star"/></svg></button></div>
+   <div class="folio"><button id="volume" data-tab="toc"></button><i></i><span id="chapN"></span><i></i><span id="size"></span><button id="pageQuick" data-layout="pages" title="切换到左右翻页" aria-label="切换到左右翻页"><svg class="icon" aria-hidden="true"><use href="#i-pages"/></svg>翻页</button><button id="pin" title="在此处加书签" aria-label="在此处加书签"><svg class="icon"><use href="#i-star"/></svg></button></div>
    <h1 id="title" tabindex="-1"></h1>
   </header>
   <article></article>
   <div class="endword"><svg class="icon"><use href="#i-wave"/></svg><span id="ending"></span></div>
+  </div></div>
+  <div class="leafFoot">
+   <span id="leafNumber"></span>
+   <span id="leafCenter"><svg class="icon" aria-hidden="true"><use href="#i-wave"/></svg><span id="leafEnd"></span></span>
+   <span id="leafProgress"></span>
+  </div>
+  <nav id="deck" aria-label="翻页工具">
+   <div class="deckline">
+    <button id="chapterBack">上一章</button><output id="pageLabel" aria-live="polite"></output><button id="chapterAhead">下一章</button>
+   </div>
+   <div class="deckline scrub">
+    <button id="leafBack" aria-label="上一页"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <input id="seek" type="range" min="1" value="1" step="1" aria-label="本章页码">
+    <button id="leafAhead" aria-label="下一页"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+   </div>
+   <div class="deckline anchors">
+    <button id="leafBookmark"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span>加书签</span></button>
+    <button data-layout="scroll"><svg class="icon" aria-hidden="true"><use href="#i-scroll"/></svg>切回滚动</button>
+    <button id="leafHide"><svg class="icon" aria-hidden="true"><use href="#i-focus"/></svg>收起菜单</button>
+   </div>
+  </nav>
   <nav class="pager" aria-label="章节翻页">
    <button id="prev"><svg class="icon"><use href="#i-back"/></svg><span>上一章</span></button>
    <button data-tab="toc"><svg class="icon"><use href="#i-index"/></svg>目录</button>
@@ -120,6 +154,13 @@
 <dialog id="prefs" aria-label="阅读设置">
  <div class="tabs"><strong>阅读设置</strong><button class="close" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button></div>
  <div class="inner">
+  <fieldset id="turnMode"><legend>阅读方式</legend>
+   <div class="layouts">
+    <button data-layout="scroll"><svg class="icon" aria-hidden="true"><use href="#i-scroll"/></svg>上下滚动</button>
+    <button data-layout="pages"><svg class="icon" aria-hidden="true"><use href="#i-pages"/></svg>左右翻页</button>
+   </div>
+   <div id="turnTip">左右滑动或轻点两侧翻页，轻点中央开关菜单。</div>
+  </fieldset>
   <div id="previewText">水上铺开了两条一眼望不到尽头的红路。</div>
   <fieldset id="palettes"><legend>底色</legend><div class="opts">
    <button data-v="paper" title="米纸"><i></i>米纸</button><button data-v="white" title="白瓷"><i></i>白瓷</button><button data-v="green" title="豆青"><i></i>豆青</button><button data-v="dark" title="深夜"><i></i>深夜</button>

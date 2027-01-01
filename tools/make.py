@@ -33,7 +33,7 @@ def build(b):
     cover=base64.b64encode((ROOT/'reader'/'cover.jpg').read_bytes()).decode()
     html=(read('reader/template.html')
           .replace('/*@@CSS@@*/',read('reader/styles.css'))
-          .replace('/*@@JS@@*/',read('reader/reader.js'))
+          .replace('/*@@JS@@*/',read('reader/pages.js')+'\n'+read('reader/reader.js'))
           .replace('@@COVER@@',cover).replace('@@BOOK@@',payload))
     assert '@@' not in html and '<script id="data"' in html
     put(OUT/'index.html',html)

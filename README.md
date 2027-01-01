@@ -2,11 +2,11 @@
 
 # 人齐了就走
 
-**连载中**　·　6 卷　·　164 章　·　59.7 万字（含标点）
+**连载中**　·　6 卷　·　166 章　·　60.4 万字（含标点）
 
 无限流　/　群像　/　双男主　/　轻喜剧
 
-[**打开阅读器**](https://esteying.github.io/mianzhou-106/)　·　[从第一章开始](https://esteying.github.io/mianzhou-106/#c1)　·　[第 164 章](https://esteying.github.io/mianzhou-106/#c164)
+[**打开阅读器**](https://esteying.github.io/mianzhou-106/)　·　[从第一章开始](https://esteying.github.io/mianzhou-106/#c1)　·　[第 166 章](https://esteying.github.io/mianzhou-106/#c166)
 
 > “你出院的时候是怎么答应我的？”
 >
@@ -31,11 +31,15 @@
 | 卷三 | [拎包入住](https://esteying.github.io/mianzhou-106/#c41) | 41 – 62 |
 | 卷四 | [本人签收](https://esteying.github.io/mianzhou-106/#c63) | 63 – 82 |
 | 卷五 | [探视时间](https://esteying.github.io/mianzhou-106/#c83) | 83 – 113 |
-| 卷六 | [人齐了就走](https://esteying.github.io/mianzhou-106/#c114) | 114 – 164 |
+| 卷六 | [人齐了就走](https://esteying.github.io/mianzhou-106/#c114) | 114 – 166 |
 
 ## 阅读
 
-网页可调字号、行距、字体和配色，支持全文搜索。点按正文可收起工具栏，双击段落添加书签，键盘左右键可翻章。进度和书签保存在当前浏览器中。
+手机扉页可以选「上下滚动」或「左右翻页」。阅读中点「Aa」随时切换，书签和进度保存在当前浏览器中。
+
+* 翻页时左右滑动，或轻点左右两侧。轻点中央打开菜单，可拖动进度条、选章、切回滚动。右上角可添加书签。
+* 滚动时轻点正文收起工具栏，电脑上双击段落可加书签。
+* 两种方式都支持全文搜索、日夜切换、字体字号、行距和配色。键盘左右键分别翻页或翻章。
 
 在网页目录旁点「下载」，可选择 EPUB、单文件 HTML 或 UTF-8 文本。直接下载仓库后，双击 `docs/index.html` 也能离线阅读。
 
