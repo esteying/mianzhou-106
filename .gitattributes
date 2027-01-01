@@ -1,0 +1,3 @@
+*.epub binary
+*.jpg binary
+docs/book.txt -text

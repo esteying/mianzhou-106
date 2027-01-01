@@ -1,0 +1,53 @@
+<a href="https://esteying.github.io/mianzhou-106/"><img src="reader/cover.jpg" width="200" align="right" alt="一尾大红鲤鱼驮着蓝白中巴跃出江面"></a>
+
+# 人齐了就走
+
+**连载中**　·　6 卷　·　164 章　·　59.7 万字（含标点）
+
+无限流　/　群像　/　双男主　/　轻喜剧
+
+[**打开阅读器**](https://esteying.github.io/mianzhou-106/)　·　[从第一章开始](https://esteying.github.io/mianzhou-106/#c1)　·　[第 164 章](https://esteying.github.io/mianzhou-106/#c164)
+
+> “你出院的时候是怎么答应我的？”
+>
+> “我不答应你能出院吗？”
+
+鲍驰借了姐夫的西装，去一场婚礼上扮演新娘的第八任前夫。日结八百，包吃包车。
+
+其实他是去找人的。
+
+四个月前，有个男人守在病床边，非逼他发誓，这辈子再也不上那辆白车。有人告诉鲍驰，那个人至今还站在车上。
+
+这趟车，去时十个座，回来也是。至于坐的是谁，车不管。
+
+<br clear="both">
+
+## 分卷
+
+| 卷次 | 卷名 | 章节 |
+| --- | --- | --- |
+| 卷一 | [娘家人](https://esteying.github.io/mianzhou-106/#c1) | 1 – 15 |
+| 卷二 | [天黑请开麦](https://esteying.github.io/mianzhou-106/#c16) | 16 – 40 |
+| 卷三 | [拎包入住](https://esteying.github.io/mianzhou-106/#c41) | 41 – 62 |
+| 卷四 | [本人签收](https://esteying.github.io/mianzhou-106/#c63) | 63 – 82 |
+| 卷五 | [探视时间](https://esteying.github.io/mianzhou-106/#c83) | 83 – 113 |
+| 卷六 | [人齐了就走](https://esteying.github.io/mianzhou-106/#c114) | 114 – 164 |
+
+## 阅读
+
+网页可调字号、行距、字体和配色，支持全文搜索。点按正文可收起工具栏，双击段落添加书签，键盘左右键可翻章。进度和书签保存在当前浏览器中。
+
+在网页目录旁点「下载」，可选择 EPUB、单文件 HTML 或 UTF-8 文本。直接下载仓库后，双击 `docs/index.html` 也能离线阅读。
+
+## 版本
+
+每章正文存放在 `chapters/`，卷目及收录范围见 `book.json`。阅读器与封面在 `reader/`，GitHub Pages 使用 `main` 分支的 `/docs` 目录。
+
+用 Python 3.10 或更高版本重新生成并核对三种格式，无需安装第三方库。
+
+```sh
+python3 tools/make.py
+python3 tools/check.py
+```
+
+校验通过后，将 `dist/` 中的三个文件复制到 `docs/` 即可更新发布版。额外的浏览器测试 `tools/qa.py` 使用 Playwright 和 Chromium。
