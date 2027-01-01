@@ -2,11 +2,11 @@
 
 # 人齐了就走
 
-**连载中**　·　6 卷　·　172 章　·　63.6 万字（含标点）
+**连载中**　·　6 卷　·　174 章　·　64.4 万字（含标点）
 
 无限流　/　群像　/　双男主　/　轻喜剧
 
-[**打开阅读器**](https://esteying.github.io/mianzhou-106/)　·　[从第一章开始](https://esteying.github.io/mianzhou-106/#c1)　·　[第 172 章](https://esteying.github.io/mianzhou-106/#c172)
+[**打开阅读器**](https://esteying.github.io/mianzhou-106/)　·　[从第一章开始](https://esteying.github.io/mianzhou-106/#c1)　·　[第 174 章](https://esteying.github.io/mianzhou-106/#c174)
 
 > “你出院的时候是怎么答应我的？”
 >
@@ -31,7 +31,7 @@
 | 卷三 | [拎包入住](https://esteying.github.io/mianzhou-106/#c41) | 41 – 62 |
 | 卷四 | [本人签收](https://esteying.github.io/mianzhou-106/#c63) | 63 – 82 |
 | 卷五 | [探视时间](https://esteying.github.io/mianzhou-106/#c83) | 83 – 113 |
-| 卷六 | [人齐了就走](https://esteying.github.io/mianzhou-106/#c114) | 114 – 172 |
+| 卷六 | [人齐了就走](https://esteying.github.io/mianzhou-106/#c114) | 114 – 174 |
 
 ## 阅读
 
