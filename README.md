@@ -41,7 +41,7 @@
 
 ## 版本
 
-每章正文存放在 `chapters/`，卷目及收录范围见 `book.json`。阅读器与封面在 `reader/`，GitHub Pages 使用 `main` 分支的 `/docs` 目录。
+每章正文存放在 `chapters/`，卷目及收录范围见 `book.json`。阅读器与封面在 `reader/`，`main` 分支的 `docs/` 保存当前阅读版，GitHub Pages 从 `gh-pages` 分支根目录发布。
 
 用 Python 3.10 或更高版本重新生成并核对三种格式，无需安装第三方库。
 
@@ -50,4 +50,4 @@ python3 tools/make.py
 python3 tools/check.py
 ```
 
-校验通过后，将 `dist/` 中的三个文件复制到 `docs/` 即可更新发布版。额外的浏览器测试 `tools/qa.py` 使用 Playwright 和 Chromium。
+校验通过后，将 `dist/` 中的三个文件复制到 `docs/`，再把相同文件同步到 `gh-pages` 分支的根目录。额外的浏览器测试 `tools/qa.py` 使用 Playwright 和 Chromium。
